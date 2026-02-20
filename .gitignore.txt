@@ -1,0 +1,24 @@
+# Python Bytecode (the __pycache__ stuff)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.env
+
+# Streamlit logs and local config
+.streamlit/
+! .streamlit/config.toml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large models or temporary audio
+*.mp3
+*.wav
+*.m4a
+*.flac
+.cache/
